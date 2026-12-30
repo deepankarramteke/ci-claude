@@ -18,4 +18,4 @@ jobs:
       - name: Run Claude Code
         run: claude -p "name 10 national parks in USA"
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
