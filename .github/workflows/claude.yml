@@ -16,6 +16,6 @@ jobs:
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       - name: Run Claude Code
-        run: claude -p "Summarize this repository."
+        run: claude -p "name 10 national parks in USA"
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
