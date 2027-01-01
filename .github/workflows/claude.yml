@@ -16,6 +16,6 @@ jobs:
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       - name: Run Claude Code
-        run: claude -p "name 10 national parks in india"
+        run: claude -p "write a python code which uses claude agent sdk to explian how agent is created"
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
