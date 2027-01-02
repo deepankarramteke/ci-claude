@@ -25,7 +25,7 @@ jobs:
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       - name: Run Claude Code
-        run: claude --allowedTools "Read,Write,Edit" -p "write a python code which uses claude agent sdk to explain how agent is created"
+        run: claude --allowedTools "Read,Write,Edit" -p "edit test.py and write a sample python code"
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
